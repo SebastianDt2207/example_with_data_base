@@ -1,0 +1,5 @@
+user,progress_aboardday
+Host,74-49c.h.filess.io
+Data base name,progress_aboardday
+password,d3032825bbb9da293e2ae15a501b9181cf1e319e
+port,61031
